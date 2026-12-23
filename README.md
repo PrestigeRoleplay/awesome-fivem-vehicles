@@ -28,6 +28,7 @@
 - [ToolKitV](https://github.com/UmbrellaRE/ToolKitV) - Texture optimizer for GTA V/FiveM resources. Texture-only; does not support 3D model optimization.
 - [OpenIV](https://openiv.com/) - The essential GTA V file editor for browsing and extracting game archives (RPF), textures, and models.
 - [CodeWalker](https://github.com/dexyfex/CodeWalker) - 3D map and model viewer for GTA V. Useful for inspecting YFT/YDR models and YTD textures.
+- [YTD Texture Memory Calculator](https://nilo3d.com/tools/ytd-texture-size/) - Free browser tool that shows the streaming memory of each texture in a .ytd before the server prints the oversized asset warning. No upload.
 
 ## GTA V Enhanced (gen9)
 
@@ -58,6 +59,7 @@ Free to open and preview; exports and processing are paid with credits, and each
 - [GTA 5 Vehicles Database](https://fivemrides.com/gta-5-vehicles/) - One page per vanilla vehicle with spawn code, JOAAT hash, handling.meta numbers and audioNameHash.
 - [FiveM Glossary](https://fivemrides.com/fivem-glossary/) - Plain-English definitions: add-on vs replace, modkit, LOD, YTD, YFT, fxmanifest and more.
 - [FiveMRides Community](https://fivemrides.com/community/) - Free gallery of weapon skins, liveries, plates and textures made by members.
+- [fivem-spawn-codes](https://github.com/nilo3ddev/fivem-spawn-codes) - Spawn codes of every GTA V vehicle, weapon and ped as CSV and JSON, for scripts and spreadsheets (MIT).
 
 ## Engine Sound Packs
 
